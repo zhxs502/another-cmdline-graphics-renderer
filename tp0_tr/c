@@ -1,0 +1,1 @@
+tcc ./tp0.c -otp0 -lm
